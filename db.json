@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "name": "ibrohim",
+      "username": "Khusanboyev",
+      "id": "vdw401wf-88"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "title": "My First Post",
+      "content": "This is the content of my first post.",
+      "authorId": 1
+    }
+  ]
+}
